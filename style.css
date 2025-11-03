@@ -1,0 +1,151 @@
+/* Header and Banner */
+.maincontainer {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.banner {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+ border-radius: 8px;
+ margin-bottom: 10px;
+}
+
+/* Navigation */
+.navigate {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #00796b;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  
+}
+.navigate a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  margin: 0 15px;
+  padding: 8px 12px;
+
+}
+
+.navigate a:hover {
+  text-decoration: underline;
+  background-color: darkseagreen;
+}
+
+/* Sections */
+section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #fdfafa;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+section h1, section h2, section h3 {
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+section p {
+  margin-bottom: 10px;
+}
+/* Images */
+section img {
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  background-color: #004d40;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+.head{
+    text-align: center;
+}
+.banner{
+    width: 50%;
+}
+.inputs{
+    padding: 15px;
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+    text-align: left;
+    border: 1px solid gray;  
+
+    border-radius: 5px;
+  
+    
+} 
+/* Responsive Design */
+@media (max-width: 850px) {
+  .logo,.banner{
+    display: block;
+    width: 100%;
+    margin: 10px auto;
+  } 
+  }
+.button{
+  padding: 10px 20px;
+  background-color: #00796b;
+  border-radius: 10px;
+  color: bisque;
+  margin-top: 10px;
+  width: auto;
+  cursor: pointer;
+
+}
+.text-background{
+  
+  background-size: cover;
+  background-position: center;
+  padding: 40px;
+  color: rgb(19, 18, 18);
+  
+}
+input{
+  width: 80%;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 12px;
+}
+textarea{
+  width: 80%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95em;
+  transition: border-color 0.3s;
+}
+video{
+  background-color: #00796b;
+  max-width: 100%;
+}
+
+ 
+  
+
+
+     
+    
+
+    
+ 
+    
